@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity><description>Coba manipulasi skor dan jumlah benar melalui request klien; verifikasi server menghitung skor resmi.</description><name>QZ-15</name><tag></tag><integratedEntity><productName>TESTOPS</productName><type>TESTCASE</type></integratedEntity><comment></comment><recordOption>OTHER</recordOption><testCaseGuid>11111111-1111-4111-8111-000000000015</testCaseGuid></TestCaseEntity>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebServiceRequestEntity>
+   <description>POST /api/tests/{slug}/attempts</description>
+   <name>StartAttempt</name>
+   <tag></tag>
+   <elementGuidId>8a6f3a16-4a7c-4ac7-a7fe-8f3ebc1df901</elementGuidId>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <autoUpdateContent>true</autoUpdateContent>
+   <connectionTimeout>-1</connectionTimeout>
+   <followRedirects>false</followRedirects>
+   <httpBody></httpBody>
+   <httpBodyContent></httpBodyContent>
+   <httpBodyType></httpBodyType>
+   <httpHeaderProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Cookie</name>
+      <type>Main</type>
+      <value>${sessionCookie}</value>
+      <webElementGuid>0249aec1-fb22-48b9-8fb7-4a0fd4020051</webElementGuid>
+   </httpHeaderProperties>
+   <httpHeaderProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>Content-Type</name>
+      <type>Main</type>
+      <value>application/json</value>
+      <webElementGuid>a28e9251-021e-4785-8518-8f8340043f63</webElementGuid>
+   </httpHeaderProperties>
+   <katalonVersion>11.7.0</katalonVersion>
+   <maxResponseSize>-1</maxResponseSize>
+   <migratedVersion>5.4.1</migratedVersion>
+   <path></path>
+   <restRequestMethod>POST</restRequestMethod>
+   <restUrl>http://localhost:3000/api/tests/${slug}/attempts</restUrl>
+   <serviceType>RESTful</serviceType>
+   <soapBody></soapBody>
+   <soapHeader></soapHeader>
+   <soapRequestMethod></soapRequestMethod>
+   <soapServiceEndpoint></soapServiceEndpoint>
+   <soapServiceFunction></soapServiceFunction>
+   <socketTimeout>-1</socketTimeout>
+   <useServiceInfoFromWsdl>true</useServiceInfoFromWsdl>
+   <variables>
+      <defaultValue>''</defaultValue>
+      <description>Session cookie</description>
+      <id>0a1f3f96-4a8f-43e6-9ee7-quiz0001</id>
+      <masked>false</masked>
+      <name>sessionCookie</name>
+   </variables>
+   <variables>
+      <defaultValue>logika-test-1</defaultValue>
+      <description>Test slug</description>
+      <id>0a1f3f96-4a8f-43e6-9ee7-quiz0002</id>
+      <masked>false</masked>
+      <name>slug</name>
+   </variables>
+   <wsdlAddress></wsdlAddress>
+</WebServiceRequestEntity>

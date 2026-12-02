@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity><description>Biarkan Tes 1 terbuka dan verifikasi tetap berjalan tanpa timer atau submit otomatis.</description><name>QZ-03</name><tag></tag><integratedEntity><productName>TESTOPS</productName><type>TESTCASE</type></integratedEntity><comment></comment><recordOption>OTHER</recordOption><testCaseGuid>11111111-1111-4111-8111-000000000003</testCaseGuid></TestCaseEntity>

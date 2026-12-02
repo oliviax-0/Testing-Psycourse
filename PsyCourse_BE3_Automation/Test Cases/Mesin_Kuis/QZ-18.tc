@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity><description>Akun Single Test dapat membuka Test 2 yang dibeli, tetapi bukan Test 2 kategori lain.</description><name>QZ-18</name><tag></tag><integratedEntity><productName>TESTOPS</productName><type>TESTCASE</type></integratedEntity><comment></comment><recordOption>OTHER</recordOption><testCaseGuid>5e6da310-2534-48b0-9864-b0cc94a0a018</testCaseGuid></TestCaseEntity>
